@@ -1,0 +1,47 @@
+1. User Registration
+
+User Story: As a customer, I want to register on the website so that I can create an account.
+
+    Given: The customer is on the registration page.
+    When: The customer enters valid details (name, email, password) and clicks the Register button.
+    Then: A new customer account should be created successfully.
+
+2. User Login
+
+User Story: As a customer, I want to log in so that I can access my account.
+
+    Given: The customer has already registered.
+    When: The customer enters a valid email and password and clicks Login.
+    Then: The customer should be successfully logged into the website.
+
+3. View Food Menu
+
+User Story: As a customer, I want to view the food menu so that I can select my favourite food.
+
+    Given: The customer visits the food menu page.
+    When: The customer clicks on the Menu option.
+    Then: All available food items with names, images, and prices should be displayed.
+
+4. Add to Cart
+
+User Story: As a customer, I want to add food items to my cart so that I can order multiple items.
+
+    Given: The customer is viewing the food menu.
+    When: The customer clicks the Add to Cart button.
+    Then: The selected food item should be added to the shopping cart.
+
+5. Place an Order
+
+User Story: As a customer, I want to place an order so that I can receive food at my location.
+
+    Given: The customer has added food items to the cart.
+    When: The customer enters the delivery address and clicks the Place Order button.
+    Then: The order should be placed successfully, and an order confirmation should be displayed.
+
+6. Online Payment
+
+User Story: As a customer, I want to make online payments so that I can pay for my food order.
+
+    Given: The customer has placed an order and selected online payment.
+    When: The customer completes the payment successfully.
+    Then: The payment status should be displayed as Successful, and the order should be confirmed.
